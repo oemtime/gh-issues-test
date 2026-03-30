@@ -6,9 +6,8 @@ function add(a, b) {
     return a + b;
 }
 
-// TODO: Fix typo in function name
-function calcualte(x, y) {
+function calculate(x, y) {
     return x * y;
 }
 
-module.exports = { greet, add, calcualte };
+module.exports = { greet, add, calculate };
